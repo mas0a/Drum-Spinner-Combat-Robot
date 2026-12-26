@@ -1,17 +1,19 @@
 Link,Item,Unit Price,Quantity,Line Total,Grant?,Weight (g),Line Weight (g)
-https://repeat-robotics.com/collections/drive-motors/products/tangent-drive-1406,Tangent Drive 1406 - Antweight drive motor,20.00,2,40.00,Y,13.00,26.00
-https://repeat-robotics.com/collections/electronics/products/repeat-am32-dual-brushless-drive-esc,AM32 Dual Brushless Drive ESC,45.00,1,45.00,Y,6.00,6.00
-https://roachrobotics.com/products/get-a-grip-wheels-pair?variant=46700432556219,GET.A.GRIP Wheels (Pair) 1.5in,15.00,1,15.00,N,18.20,18.20
-https://roachrobotics.com/products/get-a-grip-hub?variant=46700490916027,GET.A.GRIP Hubs (Pair) 4mm,5.00,1,5.00,N,3.50,3.50
-https://repeat-robotics.com/collections/electronics/products/readytosky-35a-blheli_s-ant-weapon-esc,BLHeli_S 35A Ant Spinner ESC,13.50,1,13.50,Y,6.00,6.00
-https://repeat-robotics.com/products/repeat-2822-mk3,Repeat 2822 Mk3 1800Kv,20.00,1,20.00,Y,46.00,46.00
-https://www.amazon.com/Smoke-Stopper-FPV-Drone-Short-Circuit/dp/B0CTH94Y21,Smoke Stopper for FPV Drone: Short-Circuit Protection XT30/XT60,9.99,1,9.99,Y,,0.00
-https://repeat-robotics.com/products/fingertech-switch?pr_prod_strat=e5_desc&pr_rec_id=e4ce260a9&pr_rec_pid=10298123681973&pr_ref_pid=10369442152629&pr_request_id=6fd837cb-8589-41e1-b949-e2edf879750b-1798079685&pr_seq=uniform,Fingertech Switch,9.00,1,9.00,Y,2.15,2.15
-https://repeat-robotics.com/products/power-key-3-32in,Power Key - 3/32in,5.00,1,5.00,Y,,0.00
-https://radiomasterrc.com/products/r84-receiver,R84 V2 Receiver,8.99,1,8.99,Y,2.00,2.00
-https://www.gaoneng.shop/products/gaoneng-gnb-lihv-3s-11.4v-380mah-60c-xt30-lipo-battery?sku=18054807088535353443822283,GAONENG GNB LiHV 3S 11.4V 380mAh 60C XT30 LiPo Battery 3pcs,24.60,1,24.60,Y,27.00,27.00
-https://a.co/d/0fCRzthI,SEQURE ESC-Link Compatible with AM32/BLHeli_32 ESC Programmer Parameter Configuration Tool,10.99,1,10.99,Y,,0.00
-https://www.amazon.com/uxcell-Bearing-5x11x5mm-Shielded-Bearings/dp/B07Z3CLZP5,uxcell F685ZZ Flanged Ball Bearing 5mmx11mmx5mm,9.39,1,9.39,Y,,0.00
-https://www.amazon.com/10pcs-Thrust-Bearings-Miniature-Bearing/dp/B0DTJSMYFJ,F4-9M Thrust Ball Bearings 4x9x4mm,8.37,1,8.37,,,0.00
-https://www.amazon.com/MECCANIXITY-Stainless-Hydraulic-Injection-Industries/dp/B0FDPW2FMZ,MECCANIXITY 16Pcs 304 Stainless Steel Shoulder Bolt 4mm Dia 16mm LM3x0.5,7.59,1,7.59,,,0.00
-,TOTAL,,,232.42,,Total Weight Budget: 453.59g,136.85
+"https://repeat-robotics.com/collections/drive-motors/products/tangent-drive-1406","Tangent Drive 1406 - Antweight drive motor",20.00,2,40.00,Y,13.00,26.00
+"https://repeat-robotics.com/collections/electronics/products/repeat-am32-dual-brushless-drive-esc","AM32 Dual Brushless Drive ESC",45.00,1,45.00,Y,6.00,6.00
+"https://roachrobotics.com/products/get-a-grip-wheels-pair?variant=46700432556219","GET.A.GRIP Wheels (Pair) 1.5in",15.00,1,15.00,N,18.20,18.20
+"https://roachrobotics.com/products/get-a-grip-hub?variant=46700490916027","GET.A.GRIP Hubs (Pair) 4mm",5.00,1,5.00,N,3.50,3.50
+"https://repeat-robotics.com/collections/electronics/products/readytosky-35a-blheli_s-ant-weapon-esc","BLHeli_S 35A Ant Spinner ESC",13.50,1,13.50,Y,6.00,6.00
+"https://repeat-robotics.com/products/repeat-2822-mk3","Repeat 2822 Mk3 1800Kv",20.00,1,20.00,Y,46.00,46.00
+"https://www.amazon.com/Smoke-Stopper-FPV-Drone-Short-Circuit/dp/B0CTH94Y21","Smoke Stopper for FPV Drone: Short-Circuit Protection XT30/XT60",9.99,1,9.99,Y,,0.00
+"https://repeat-robotics.com/products/fingertech-switch","Fingertech Switch",9.00,1,9.00,Y,2.15,2.15
+"https://repeat-robotics.com/products/power-key-3-32in","Power Key - 3/32in",5.00,1,5.00,Y,,0.00
+"https://www.amazon.com/Radiomaster-R84-SFHSS-Compatible-Receiver/dp/B0DYMY5L3G","R84 V2 Receiver",14.98,1,14.98,Y,2.00,2.00
+"https://rcdrone.top/products/gaoneng-gnb3803s60whv-lipo-battery?variant=53246310088928","GAONENG GNB GNB3803S60WHV LiHV 3S 11.4V 380mAh 60C XT30 LiPo Battery",26.50,1,26.50,Y,27.00,27.00
+"https://a.co/d/0fCRzthI","SEQURE ESC-Link Compatible with AM32/BLHeli_32 ESC Programmer",10.99,1,10.99,Y,,0.00
+"https://www.amazon.com/uxcell-Bearing-5x11x5mm-Shielded-Bearings/dp/B07Z3CLZP5","uxcell F685ZZ Flanged Ball Bearing 5mmx11mmx5mm",9.39,1,9.39,Y,,0.00
+"https://www.amazon.com/10pcs-Thrust-Bearings-Miniature-Bearing/dp/B0DTJSMYFJ","F4-9M Thrust Ball Bearings, 4x9x4mm",8.37,1,8.37,,,0.00
+"https://www.amazon.com/MECCANIXITY-Stainless-Hydraulic-Injection-Industries/dp/B0FDPW2FMZ","MECCANIXITY 16Pcs 304 Stainless Steel Shoulder Bolt 4mm Dia 16mm LM3x0.5",7.59,1,7.59,,,0.00
+,"Repeat Shipping",5.00,1,5.00,,,0.00
+,"Amazon Tax",3.68,1,3.68,,,0.00
+,"TOTAL",,,248.99,,,136.85
