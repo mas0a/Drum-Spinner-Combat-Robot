@@ -3,7 +3,7 @@ title: "Drum Spinner Combat Robot"
 github: "https://github.com/mas0a/Drum-Spinner-Combat-Robot"
 description: "This is my third combat robot ever and my goal is to design a more polished and better functioning drum spinner."
 created_at: "2026-12-21"
-total_time: "13h 42m"
+total_time: "15h 12m"
 ---
 
 # December 21, 2026: Archetype Research, Component Selection, and Initial Layout
@@ -142,3 +142,13 @@ Additionally, I designed a dedicated shield to help protect the robot against ho
 ![](https://fabricate.hackclub-assets.com/a9748110d06752e2091e2c7c8decbf88a275d0f46d4e226de1aa32cda53842da/image-png/image_2026-12-25_184158897.png)
 
 **Total time spent: 3h**
+
+# December 26, 2026: Shield Tolerances and Armor Refinements
+<!-- fabricate:entry 7928 -->
+
+I went back and corrected the shield's tolerances to improve how it fits against the chassis and surrounding components. I also added dedicated mounting points for the armor and lids.  I pocketed parts to remove unnecessary material and reduce weight without compromising the overall structure.
+
+![](https://fabricate.hackclub-assets.com/2a46cec0a5011953b2470d748799ff9051fe3266fc3c83e252b13e2048fb7418/image-png/image_2026-12-26_113142024.png)
+![](https://fabricate.hackclub-assets.com/406b38adeea71080b19a981cc0d36c95604cea26c6f2373c1c1a6d63fa4854f4/image-png/image_2026-12-26_113224833.png)
+
+**Total time spent: 1h 30m**
