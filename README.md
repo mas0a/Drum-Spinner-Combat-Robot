@@ -37,6 +37,8 @@ The robot uses separate ESCs for the drivetrain and weapon, allowing each system
 
 # CAD and Design
 
+<img width="1038" height="654" alt="image" src="https://github.com/user-attachments/assets/6df6aa3d-33a4-4e94-bd5c-677816089f36" />
+
 
 The design process includes:
 
@@ -60,6 +62,3 @@ The electrical system consists of three main sections:
 The system is powered by a 3S 380mAh LiHV battery, with a screw switch and removable power key included for power isolation and safety.
 
 <img width="1676" height="1188" alt="image" src="https://github.com/user-attachments/assets/09e5b010-3476-41ae-862e-2a3fac2bd99c" />
- project is open source.
-
-Feel free to explore the design, build your own version, or use it as inspiration for your own combat robot projects.
