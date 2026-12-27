@@ -62,4 +62,3 @@ The electrical system consists of three main sections:
 The system is powered by a 3S 380mAh LiHV battery, with a screw switch and removable power key included for power isolation and safety.
 
 <img width="1676" height="1188" alt="image" src="https://github.com/user-attachments/assets/09e5b010-3476-41ae-862e-2a3fac2bd99c" />
-https://cad.onshape.com/documents/f7f72c83b61c31f25caf3bfa/w/d9d02080cda2af6e5bfe9b08/e/95ab5fcde64db8d15e32b0b8
